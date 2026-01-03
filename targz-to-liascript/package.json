@@ -1,0 +1,23 @@
+{
+  "name": "comp2140",
+  "version": "1.0.0",
+  "main": "courseconverter.js",
+  "scripts": {
+    "test": "NODE_OPTIONS='--experimental-vm-modules' jest --coverage"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "fast-xml-parser": "^5.2.5",
+    "fs-extra": "^11.3.1",
+    "tar": "^7.4.3",
+    "turndown": "^7.2.1"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "prettier": "3.6.2"
+  }
+}
